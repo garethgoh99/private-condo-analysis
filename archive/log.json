@@ -1915,5 +1915,32 @@
    "new_release": false,
    "releases": 2
   }
+ },
+ {
+  "run": "2026-12-23T23:25:29.561474+00:00",
+  "transactions": {
+   "pulled": 129636,
+   "archive_before": 136496,
+   "archive_after": 136496,
+   "window_start": "2021-12",
+   "kept_older_than_window": 5326,
+   "earliest": "2021-10",
+   "latest": "2026-12"
+  },
+  "rentals": {
+   "pulled": 7220,
+   "archive_before": 7818,
+   "archive_after": 7818
+  },
+  "dev_sales": {
+   "pulled": 3979,
+   "archive_before": 4204,
+   "archive_after": 4204
+  },
+  "pipeline": {
+   "pulled": 83,
+   "new_release": false,
+   "releases": 2
+  }
  }
 ]
